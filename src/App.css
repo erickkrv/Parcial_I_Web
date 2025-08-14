@@ -1,38 +1,70 @@
-.App {
-  text-align: center;
-}
+/* ejemlos_unit_testing_front/src/App.css */
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  background: linear-gradient(135deg, #0f3270 0%, #2575fc 100%);
   min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.login-container {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  max-width: 350px;
+  margin: 80px auto;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.login-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0f3270;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  height: 1.8rem;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 1.2rem;
+}
+
+
+.login-input {
+  padding: 0.7rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.login-input:focus {
+  border-color: #0f3270;
+  outline: none;
+}
+
+.login-button {
+  background: #0f3270;
+  color: #fff;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 1rem;
+}
+
+.login-button:disabled {
+  background: #b3c6fc;
+  cursor: not-allowed;
+}
+
+.login-button:hover:not(:disabled) {
+  background: #0f3270;
 }
